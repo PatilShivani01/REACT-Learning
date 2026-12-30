@@ -2,9 +2,9 @@
 
 const Contact = () => {
   return (
-    <div>
+    <h1>
       Here you can Contact us...
-    </div>
+    </h1>
   )
 }
 

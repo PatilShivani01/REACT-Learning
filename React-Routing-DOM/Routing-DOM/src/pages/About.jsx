@@ -2,9 +2,9 @@
 
 const About = () => {
   return (
-    <div>
+    <h1>
       Hello! This is about.
-    </div>
+    </h1>
   )
 }
 
